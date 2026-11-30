@@ -1,13 +1,13 @@
 {
-  "name": "parzival-proto4diged",
+  "name": "developing-for-science",
   "version": "0.0.1",
   "description": "Slides for the DSL Presentation 2026",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "open": "eloc open \"./parzival-proto4digEd.md\" --css \"./style.css\"",
+    "open": "eloc open \"./developing-for-science.md\" --css \"./style.css\"",
     "start": "npm run open",
-    "build": "eloc build \"./parzival-proto4digEd.md\" --css \"./style.css\" --include \"./img/**\""
+    "build": "eloc build \"./developing-for-science.md\" --css \"./style.css\" --include \"./img/**\""
   },
   "repository": {
     "type": "git",

@@ -1,4 +1,4 @@
-# parzival-proto4digEd
+# developing-for-science
 
 Presentation for the presentation on how we work at DSL in contrast to the industry 
 
@@ -17,4 +17,4 @@ Or simlply `eloc deck.md`
 
 | presentation                              | command                                                             |
 | ----------------------------------------- | ------------------------------------------------------------------- |
-| [parzival-proto4digEd](parzival-proto4digEd.md) | `npm exec -- eloc open parzival-proto4digEd.md --css "style.css"` |
+| [developing-for-science](developing-for-science.md) | `npm exec -- eloc open developing-for-science.md --css "style.css"` |
