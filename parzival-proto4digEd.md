@@ -5,14 +5,14 @@ Alles anders im Forschungsumfeld?
 <span class="cover-branding">
   <span class="cover-footer">
     <span>Sebastian Flick</span>
-    <span>01.12.26</span>
+    <span>01.12.2026</span>
     <span>Data Science Lab</span>
   </span>
 </span>
 
 ---
 
-[https://dsl-unibe-ch.github.io/parzival-proto4digEd](https://dsl-unibe-ch.github.io/parzival-proto4digEd)
+[https://dsl-unibe-ch.github.io/developing-for-science](https://dsl-unibe-ch.github.io/developing-for-science)
 
 ![qr-code](img/qr.png)
 
