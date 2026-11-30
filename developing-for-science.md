@@ -20,21 +20,21 @@ Alles anders im Forschungsumfeld?
 
 ## Projekte
 
-- [digitale Editionen](https://dhbern.github.io/presentation_parzival/textzeugen/d-mk/719/25)
+- [Digitale Editionen](https://dhbern.github.io/presentation_parzival/textzeugen/d-mk/719/25)
 - [Kataloge](https://herbarium-bernense.ch/)
 - [Interfaces für die Forschungsarbeit](https://plant3d.ips.unibe.ch)
 - [Workflows für Forschende und Studierende](https://github.com/DHBern/danina-data)
 - [Interfaces mit Hardware-Komponente für Museen](https://dhbern.github.io/NMB-mercenaries/intro/1)
 - [Chatbots](https://www.unibe.ch/studium/starterkit_fuers_studium/fuer_lehrende/lehrveranstaltungsevaluation/index_ger.html)
-- uvm.
+- Uvm.
 
 ---
 ## Infrastruktur
 
 - Grad der Freiheit abhängig von der Art der Daten
 - Bei öffentlichen Daten: GitHub Pages wo möglich
-- eigenes HPC Cluster (UBELIX)
-- eigene VMs
+- Eigenes HPC Cluster (UBELIX)
+- Eigene VMs
 
 ---
 
@@ -64,7 +64,7 @@ Alles anders im Forschungsumfeld?
 - Folglich tauchen Requirements manchmal erst während des laufenden Projekts auf. Das fordert hohe Flexibilität von allen beteiligten. ([Texting in Time](https://dsl-unibe-ch.github.io/TiT-visualizations/))
 
 ---
-### unerfahrene Projektpartner
+### Unerfahrene Projektpartner
 
 - Unsere Partner sind Forscher\*innen, nebenbei Projektleiter\*innen.
 
@@ -75,7 +75,7 @@ Alles anders im Forschungsumfeld?
 
 ---
 
-### langfristige Zugänglichkeit
+### Langfristige Zugänglichkeit
 
 - Viele aus Forschungsprojekten hervorgegangene Produkte sollen über Dekaden hinweg online verfügbar bleiben
 - Sie sollen nach den [FAIR-Prinzipien](https://www.gofair.foundation/fair-principles) erreichbar sein
@@ -99,9 +99,9 @@ Alles anders im Forschungsumfeld?
 ## Unsere Lehren
 
 ---
-### statische Websites
+### Statische Websites
 
-- minimale Maintenance
+- Minimale Maintenance
 - Sehr hohe Sicherheit
 - Sehr hohe Beständigkeit
 - Was nicht statisch geht als Service umsetzen (lassen)
@@ -114,7 +114,7 @@ Alles anders im Forschungsumfeld?
 
 ### Einsatz von KI erlaubt Konzentration auf das Fachgebiet
 
-- vor LLMs war ein Grundwissen in sehr vielen Standards und Nischen notwendig (ODD)
+- Vor LLMs war ein Grundwissen in sehr vielen Standards und Nischen notwendig (ODD)
 - Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren, weil oberflächliche Dinge in jeder Nische von LLMs erledigt werden können
 
 ---
