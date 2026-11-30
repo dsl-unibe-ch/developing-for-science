@@ -60,8 +60,8 @@ Alles anders im Forschungsumfeld?
 
 ### Beschränkt-vorhersehbare Projekte
 
-- Forschende betreiben oft Grundlagenforschung und können sich nicht auf bewährte Verfahren stützen. Wir machen, was wir machen, oft zum ersten Mal ([plant3d](https://plant3d.ips.unibe.ch))
-- Folglich tauchen Requirements manchmal erst während des laufenden Projekts auf. --> Fordert hohe Flexibilität von allen beteiligten. ([Texting in Time](https://dsl-unibe-ch.github.io/TiT-visualizations/))
+- Forschende betreiben oft Grundlagenforschung und können sich nicht auf bewährte Verfahren stützen. Oft entwickeln wir etwas zum ersten Mal. ([plant3d](https://plant3d.ips.unibe.ch))
+- Folglich tauchen Requirements manchmal erst während des laufenden Projekts auf. Das fordert hohe Flexibilität von allen beteiligten. ([Texting in Time](https://dsl-unibe-ch.github.io/TiT-visualizations/))
 
 ---
 ### unerfahrene Projektpartner
@@ -69,20 +69,20 @@ Alles anders im Forschungsumfeld?
 - Unsere Partner sind Forscher\*innen, nebenbei Projektleiter\*innen.
 
 ---
-### Finanzierung ist zeitlich beschränkt
+### Finanzierung ist zeitlich begrenzt
 
-- Forschungsprojekte sind durch eine Laufzeit beschränkt. Danach sind keine Mittel mehr verfügbar.
-
----
-
-### Zugänglichkeit für viele Jahre
-
-- Viele Produkte, die aus der Forschungsarbeit entstehen sollen für Dekaden online sein.
-- nach den [FAIR-Prinzipien](https://www.gofair.foundation/fair-principles) erreichbar sein.
+- Forschungsprojekte sind durch eine Laufzeit beschränkt - Danach sind keine Mittel mehr verfügbar
 
 ---
 
-### Viel Nischen-Wissen nötig
+### langfristige Zugänglichkeit
+
+- Viele aus Forschungsprojekten hervorgegangene Produkte sollen über Dekaden hinweg online verfügbar bleiben
+- Sie sollen nach den [FAIR-Prinzipien](https://www.gofair.foundation/fair-principles) erreichbar sein
+
+---
+
+### Fachliches Nischen-Wissen nötig
 
 ```xml
 <lem>unstæte geselle</lem>
@@ -109,13 +109,13 @@ Alles anders im Forschungsumfeld?
 ### Austausch ist elementar
 
 - Communities, Konferenzen, etc. sind extrem wichtig um die künftige Richtung der Entwicklungen mitzubekommen.
-- Austausch innerhalb des Teams für Synergien.
+- Synergien durch Austausch im Team erkennen
 ---
 
-### Einsatz von KI erlaubt konzentration aufs Fach
+### Einsatz von KI erlaubt Konzentration auf das Fachgebiet
 
-- vor LLMs war ein Grundwissen in sehr vielen Standards und Nischen notwendig (ODDs)
-- Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren, weil oberflächliche Dinge in jeder Nische von LLMs erledigt werden können.
+- vor LLMs war ein Grundwissen in sehr vielen Standards und Nischen notwendig (ODD)
+- Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren, weil oberflächliche Dinge in jeder Nische von LLMs erledigt werden können
 
 ---
 
