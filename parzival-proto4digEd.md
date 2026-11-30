@@ -65,6 +65,11 @@ Alles anders im Forschungsumfeld?
 - Folglich tauchen Requirements manchmal erst während des laufenden Projekts auf. --> Fordert hohe Flexibilität von allen beteiligten. ([Texting in Time](https://dsl-unibe-ch.github.io/TiT-visualizations/))
 
 ---
+### unerfahrene Projektpartner
+
+- Unsere Partner sind Forscher\*innen, nebenbei Projektleiter\*innen.
+
+---
 ### Finanzierung ist zeitlich beschränkt
 
 - Forschungsprojekte sind durch eine Laufzeit beschränkt. Danach sind keine Mittel mehr verfügbar.
@@ -110,7 +115,7 @@ Alles anders im Forschungsumfeld?
 
 ### Nischen-Wissen wird durch den Einsatz von KI weniger Zentral
 
-Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren.
+- Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren.
 
 ---
 
