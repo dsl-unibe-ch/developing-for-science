@@ -1,6 +1,6 @@
 # parzival-proto4digEd
 
-Presentation for the Workshop Proto4DigEd 2024
+Presentation for the presentation on how we work at DSL in contrast to the industry 
 
 ## Installation and usage
 

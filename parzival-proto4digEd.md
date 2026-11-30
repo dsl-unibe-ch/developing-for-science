@@ -4,16 +4,11 @@ Alles anders im Forschungsumfeld?
 
 <span class="cover-branding">
   <span class="cover-footer">
-    <span>Peter Dängeli, Sebi Flick</span>
-    <span>Proto4DigEd, 11.09.2024</span>
+    <span>Sebastian Flick</span>
+    <span>01.12.26</span>
     <span>Data Science Lab</span>
   </span>
 </span>
-
-<style>
-#  .content { filter: invert() }
-  code { opacity: 0.8 }
-</style>
 
 ---
 

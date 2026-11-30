@@ -1,7 +1,7 @@
 {
   "name": "parzival-proto4diged",
   "version": "0.0.1",
-  "description": "Slides for the Proto4DigEd Workshop 2024",
+  "description": "Slides for the DSL Presentation 2026",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dsl-unibe-ch/parzival-proto4digEd.git"
+    "url": "git+https://github.com/dsl-unibe-ch/developing-for-science.git"
   },
-  "author": "Sebastian Flick, Peter Dängeli",
+  "author": "Sebastian Flick",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/dsl-unibe-ch/parzival-proto4digEd/issues"
+    "url": "https://github.com/dsl-unibe-ch/developing-for-science/issues"
   },
-  "homepage": "https://github.com/dsl-unibe-ch/parzival-proto4digEd#readme",
+  "homepage": "https://github.com/dsl-unibe-ch/developing-for-science#readme",
   "dependencies": {
     "eloc": "^1.3.2"
   }
