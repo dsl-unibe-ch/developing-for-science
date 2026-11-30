@@ -20,21 +20,19 @@ Alles anders im Forschungsumfeld?
 
 ## Projekte
 
-- digitale Editionen
-- Kataloge
-- Interfaces für die Forschungsarbeit
-- Workflows für Forschende und Studierende
-- Chatbots
+- [digitale Editionen](https://dhbern.github.io/presentation_parzival/textzeugen/d-mk/719/25)
+- [Kataloge](https://herbarium-bernense.ch/)
+- [Interfaces für die Forschungsarbeit](https://plant3d.ips.unibe.ch)
+- [Workflows für Forschende und Studierende](https://github.com/DHBern/danina-data)
+- [Interfaces mit Hardware-Komponente für Museen](https://dhbern.github.io/NMB-mercenaries/intro/1)
+- [Chatbots](https://www.unibe.ch/studium/starterkit_fuers_studium/fuer_lehrende/lehrveranstaltungsevaluation/index_ger.html)
 - uvm.
 
-
-
-[![new-synopse](img/new-synopse.png)](https://dhbern.github.io/presentation_parzival/textzeugen/d-mk/719/25)
 ---
 ## Infrastruktur
 
 - Grad der Freiheit abhängig von der Art der Daten
-- Bei öffentlichen Daten: Github Pages wo möglich
+- Bei öffentlichen Daten: GitHub Pages wo möglich
 - eigenes HPC Cluster (UBELIX)
 - eigene VMs
 
@@ -45,6 +43,7 @@ Alles anders im Forschungsumfeld?
 - Textlab
 - Solr
 - IIIF
+- upptime
 
 ---
 
