@@ -1,9 +1,16 @@
-# Parzivals ODD‑Âventiuren
+# Development für die Wissenschaften
 
-Die Suche nach dem ewig wartbaren Gral
+Alles anders im Forschungsumfeld?
+
+<span class="cover-branding">
+  <span class="cover-footer">
+    <span>Peter Dängeli, Sebi Flick</span>
+    <span>Proto4DigEd, 11.09.2024</span>
+    <span>Data Science Lab</span>
+  </span>
+</span>
 
 <style>
-  .slide { background: url(img/dsl0.png) center; background-size: cover }
 #  .content { filter: invert() }
   code { opacity: 0.8 }
 </style>
