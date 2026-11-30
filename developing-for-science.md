@@ -104,7 +104,7 @@ Alles anders im Forschungsumfeld?
 - minimale Maintenance
 - Sehr hohe Sicherheit
 - Sehr hohe Beständigkeit
-- Was nicht statisch geht als Service umsetzen
+- Was nicht statisch geht als Service umsetzen (lassen)
 ---
 ### Austausch ist elementar
 
@@ -112,9 +112,10 @@ Alles anders im Forschungsumfeld?
 - Austausch innerhalb des Teams für Synergien.
 ---
 
-### Nischen-Wissen wird durch den Einsatz von KI weniger Zentral
+### Einsatz von KI erlaubt konzentration aufs Fach
 
-- Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren.
+- vor LLMs war ein Grundwissen in sehr vielen Standards und Nischen notwendig (ODDs)
+- Copilot erlaubt uns, uns auf unser Spezialgebiet zu fokussieren, weil oberflächliche Dinge in jeder Nische von LLMs erledigt werden können.
 
 ---
 
