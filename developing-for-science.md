@@ -67,14 +67,14 @@ Alles anders im Forschungsumfeld?
 ---
 ### Unerfahrene Projektpartner
 
-- Unsere Partner sind Forscher\*innen, nebenbei Projektleiter\*innen.
+- Wir arbeiten zusammen mit Forscher\*innen, die nebenbei Projektleiter\*innen sind.
 
 ---
 
 ### UX
 
-- Gute UX ist abhängig von den Usern
-- Unsere User sind oft Nischenuser
+- Gute UX wird von den Usern definiert
+- Unsere User sind oft Nischen-User
 - Daher funktionieren Best Practices nicht immer (Parzival)
 - Das Ziel ist nicht immer, die breite Masse zu erreichen
 
@@ -114,7 +114,7 @@ Alles anders im Forschungsumfeld?
 - Minimale Maintenance
 - Sehr hohe Sicherheit
 - Sehr hohe Beständigkeit
-- Was nicht statisch geht als Service umsetzen (lassen)
+- Was nicht statisch geht, als Service umsetzen (lassen)
 ---
 ### Austausch ist elementar
 
