@@ -20,7 +20,7 @@ Alles anders im Forschungsumfeld?
 
 ## Projekte
 
-- [Digitale Editionen](https://dhbern.github.io/presentation_parzival/textzeugen/d-mk/719/25)
+- [Digitale Editionen](https://parzival.unibe.ch/)
 - [Kataloge](https://herbarium-bernense.ch/)
 - [Interfaces für die Forschungsarbeit](https://plant3d.ips.unibe.ch)
 - [Workflows für Forschende und Studierende](https://github.com/DHBern/danina-data)
