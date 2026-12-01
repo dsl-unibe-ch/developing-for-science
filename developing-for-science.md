@@ -44,6 +44,7 @@ Alles anders im Forschungsumfeld?
 - Solr
 - IIIF
 - upptime
+- Umami
 
 ---
 
@@ -67,6 +68,15 @@ Alles anders im Forschungsumfeld?
 ### Unerfahrene Projektpartner
 
 - Unsere Partner sind Forscher\*innen, nebenbei Projektleiter\*innen.
+
+---
+
+### UX
+
+- Gute UX ist abhängig von den Usern
+- Unsere User sind oft Nischenuser
+- Daher funktionieren Best Practices nicht immer (Parzival)
+- Das Ziel ist nicht immer, die breite Masse zu erreichen
 
 ---
 ### Finanzierung ist zeitlich begrenzt
